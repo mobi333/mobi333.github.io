@@ -77,3 +77,51 @@ h2.sec{font-size:26px;margin:36px 0 8px;padding-bottom:10px;border-bottom:2px so
 footer{background:var(--green2);color:#cfe0d4;text-align:center;padding:38px 16px;font-size:14px;line-height:1.8}
 footer .fbrand{font-family:'Playfair Display',Georgia,serif;font-size:20px;color:#f3dd9a}
 footer a{color:#f3dd9a}
+/* ---------- REDESIGN v2 (10 Dec 2026): category identity + clarity ---------- */
+body.cat-nails{--accent:#a8324a;--accent-deep:#7c2233;--accent-soft:#fbe9ec}
+body.cat-earrings{--accent:#a5761a;--accent-deep:#7a5510;--accent-soft:#faf3dc}
+body.cat-hair{--accent:#7a4a8a;--accent-deep:#5b3468;--accent-soft:#f4eaf7}
+body.cat-home-decor{--accent:#2e6b46;--accent-deep:#173f2c;--accent-soft:#e9f1ea}
+.chip{background:var(--accent-soft,#f4ecd4);color:var(--accent-deep,#7a5b14)}
+.stars{color:var(--accent,var(--gold))}
+h2.sec{border-bottom-color:var(--accent-soft,#f0e3c8)}
+.facts{border-left-color:var(--accent,var(--gold))}
+.shop{background:linear-gradient(160deg,var(--accent,var(--green)),var(--accent-deep,var(--green2)))}
+.bestfor{font-size:14.5px;font-weight:700;color:var(--accent-deep,var(--green));margin:4px 0 0}
+.standfirst{font-family:'Playfair Display',Georgia,serif;font-size:clamp(18px,2.6vw,22px);line-height:1.55;color:#37463a;margin:4px 0 18px}
+.standfirst b{color:var(--accent-deep,var(--green))}
+/* per-category post layout variations */
+.cat-nails .hero-img{border:5px solid var(--accent-soft);border-radius:20px}
+.cat-earrings .hero-img{border:5px solid var(--accent-soft);border-radius:50px 20px 50px 20px}
+.cat-earrings .thumbs img{border-radius:50px 16px 50px 16px}
+.cat-hair .thumbs{grid-template-columns:repeat(3,1fr)}
+@media(max-width:560px){.cat-hair .thumbs{grid-template-columns:1fr 1fr}}
+.cat-home-decor .hero-img{aspect-ratio:16/10;object-fit:cover}
+.cat-home-decor .thumbs img{aspect-ratio:4/3;object-fit:cover}
+/* facts as a labelled grid */
+.facts-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin:6px 0 2px}
+@media(max-width:560px){.facts-grid{grid-template-columns:1fr}}
+.fact b{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fact span{font-size:16.5px;font-weight:600;color:var(--ink)}
+/* featured card on the homepage */
+.card.featured{grid-column:1/-1;display:grid;grid-template-columns:1.05fr 1fr}
+@media(max-width:680px){.card.featured{grid-template-columns:1fr}}
+.card.featured img{height:100%;aspect-ratio:auto;min-height:280px}
+.card.featured .card-body{padding:28px 30px}
+.card.featured h2{font-size:clamp(24px,3.4vw,30px)}
+/* category browse tiles with banner art */
+.cat-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:10px 0 8px}
+@media(max-width:680px){.cat-tiles{grid-template-columns:repeat(2,1fr)}}
+.cat-tile{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 6px 20px rgba(23,63,44,.14)}
+.cat-tile img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .25s ease}
+.cat-tile:hover img{transform:scale(1.05)}
+.cat-tile .tile-label{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(180deg,transparent,rgba(10,25,16,.82));color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:18px;font-weight:700}
+.cat-tile .tile-label small{display:block;font-family:'Inter',sans-serif;font-size:12px;font-weight:600;color:#e8c96a}
+/* banner hero on category pages */
+.banner-hero{position:relative;border-radius:0 0 26px 26px;overflow:hidden}
+.banner-hero img{width:100%;aspect-ratio:21/7;object-fit:cover;display:block}
+@media(max-width:680px){.banner-hero img{aspect-ratio:16/9}}
+.banner-hero .banner-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,16,.18),rgba(10,25,16,.72));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:28px 20px}
+.banner-hero h1{color:#fff;margin:0;font-size:clamp(30px,5vw,42px);text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.banner-hero p{color:#f3e3ac;margin:10px auto 0;max-width:560px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:17px;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.banner-note{font-size:11.5px;color:#9aa79b;text-align:center;margin:6px 0 0}
